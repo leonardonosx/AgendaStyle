@@ -1,0 +1,19 @@
+{
+  "name": "AgendaStyle Venezuela",
+  "short_name": "AgendaStyle VE",
+  "description": "Cartelera nacional de eventos, masterclass y formación en peluquería y barbería en Venezuela.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0b0e",
+  "theme_color": "#d97706",
+  "lang": "es-VE",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
